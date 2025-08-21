@@ -1,0 +1,21 @@
+
+#main{
+    color: blueviolet;
+}
+
+p[draggable="kir"]{
+    color: brown;
+}
+.false{
+    color: blanchedalmond;
+}
+h1{
+    text-align: center;
+}
+.ability{
+    text-align: center;
+}
+
+.ostad{
+    text-align: center;
+}
